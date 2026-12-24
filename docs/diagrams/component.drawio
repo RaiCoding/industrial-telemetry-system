@@ -1,0 +1,53 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="z98NF8CYvPHqS13aCL65" name="Page-1">
+    <mxGraphModel dx="1426" dy="766" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Ah9UE8VhqtuA-uBQRxTM-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;font face=&quot;Courier New&quot;&gt;«component»&lt;br&gt;&lt;b&gt;Sensor Simulator&lt;br&gt;&lt;/b&gt;C++&lt;/font&gt;&lt;/code&gt;&lt;/pre&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="230" x="110" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="Ah9UE8VhqtuA-uBQRxTM-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Courier New&quot;&gt;&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Courier New&quot;&gt;&lt;b&gt;Frontend&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Courier New&quot;&gt;React&lt;br&gt;&lt;/font&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="230" x="440" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="Ah9UE8VhqtuA-uBQRxTM-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Courier New;" value="&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;div&gt;&lt;b&gt;Backend&lt;/b&gt;&lt;/div&gt;&lt;div&gt;Java/Spring Boot&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="230" x="260" y="415" as="geometry" />
+        </mxCell>
+        <mxCell id="Ah9UE8VhqtuA-uBQRxTM-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Courier New&quot;&gt;&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Courier New&quot;&gt;&lt;b&gt;Database&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Courier New&quot;&gt;PostgreSQL&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="230" x="110" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="Ah9UE8VhqtuA-uBQRxTM-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontFamily=Courier New;" value="&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;div&gt;&lt;b&gt;Analytics Service&lt;/b&gt;&lt;/div&gt;&lt;div&gt;Python&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="230" x="425" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="Ah9UE8VhqtuA-uBQRxTM-6" edge="1" parent="1" source="Ah9UE8VhqtuA-uBQRxTM-2" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.395;exitY=1.024;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="Ah9UE8VhqtuA-uBQRxTM-3" value="&lt;font face=&quot;Courier New&quot;&gt;REST API&lt;/font&gt;">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <Array as="points" />
+            <mxPoint x="510" y="390" as="sourcePoint" />
+            <mxPoint x="670" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ah9UE8VhqtuA-uBQRxTM-7" edge="1" parent="1" source="Ah9UE8VhqtuA-uBQRxTM-1" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="Ah9UE8VhqtuA-uBQRxTM-3" value="&lt;font face=&quot;Courier New&quot;&gt;HTTP/JSON&lt;/font&gt;">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <Array as="points" />
+            <mxPoint x="208" y="350" as="sourcePoint" />
+            <mxPoint x="110" y="433" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ah9UE8VhqtuA-uBQRxTM-8" edge="1" parent="1" source="Ah9UE8VhqtuA-uBQRxTM-3" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" value="&lt;font face=&quot;Courier New&quot;&gt;JDBC/SQL&lt;/font&gt;">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <Array as="points" />
+            <mxPoint x="328" y="497" as="sourcePoint" />
+            <mxPoint x="230" y="580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ah9UE8VhqtuA-uBQRxTM-9" edge="1" parent="1" source="Ah9UE8VhqtuA-uBQRxTM-3" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.652;exitY=1;exitDx=0;exitDy=0;entryX=0.316;entryY=-0.019;entryDx=0;entryDy=0;exitPerimeter=0;entryPerimeter=0;" target="Ah9UE8VhqtuA-uBQRxTM-5" value="&lt;font face=&quot;Courier New&quot;&gt;HTTP/JSON&lt;/font&gt;">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <Array as="points" />
+            <mxPoint x="398" y="510" as="sourcePoint" />
+            <mxPoint x="310" y="595" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
