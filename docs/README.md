@@ -7,3 +7,7 @@
 ## Component Diagram
 
 ![Component Diagram](diagrams/component.png)
+
+## Telmetry Simulator Class Diagram
+
+![Telemetry Simulator Class Diagram](diagrams/telemetry-simulator-class-diagram.png)
