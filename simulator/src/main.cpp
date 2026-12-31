@@ -9,6 +9,7 @@
 #include "../include/Machine.hpp"
 #include <ctime>
 #include <chrono>
+#include "../include/ReadingBuffer.hpp"
 
 void displayReadings(Sensor& sensor, int numOfTests, MachineCondition condition);
 void testSensorReadings(Sensor& sensor, int numOfTests);
@@ -46,6 +47,8 @@ int main(){
 */
     std::vector<Sensor> sensors = {s1, s2, s3, s4, s5, s6};
     Machine m1 = Machine("MACHINE-001", MachineCondition::NORMAL, sensors);
+
+    /* testing machine readings for different conditions
     MachineCondition conditions[] = {MachineCondition::NORMAL, MachineCondition::OVERHEATING, MachineCondition::EXCESSIVE_VIBRATION, MachineCondition::STOPPED};
     for(int i = 0; i < std::size(conditions); i++){
         m1.setCondition(conditions[i]);
@@ -64,6 +67,36 @@ int main(){
     m1.addSensor(s7);
     m1.setCondition(MachineCondition::NORMAL);
     testMachine(m1,7);
+    */
+   ReadingBuffer readingBuff = ReadingBuffer(6);
+   std::cout << "Reading Buff Empty: " << std::boolalpha << readingBuff.isEmpty() << std::endl;
+   std::cout << "Reading Buff Full: " << readingBuff.isFull() << std::endl;
+   std::cout << "Just added " << readingBuff.addReadings(m1.collectReadings()) << "readings to the buffer." << std::endl;
+   std::cout << "Reading Buff Full: " << readingBuff.isFull() << std::endl;
+   readingBuff.removeReadings(1);
+   std::cout << "Reading Buff Full: " << readingBuff.isFull() << std::endl; 
+    try{
+        readingBuff.removeReadings(7);
+    } catch (const std::out_of_range& e){
+        std::cout << e.what();
+    }
+    try{
+        readingBuff.removeReadings(-1);
+    } catch (const std::invalid_argument& e){
+        std::cout << e.what();
+    }
+    try{
+        ReadingBuffer readingBuff1 = ReadingBuffer(-1);
+    } catch (const std::invalid_argument& e){
+        std::cout << e.what();
+    }
+    try{
+    std::vector<SensorReading> transmittedReadings = readingBuff.getReadings(-1);
+    } catch(const std::invalid_argument& e){
+        std::cout << e.what();
+    }
+    std::vector<SensorReading> transmittedReadings2 = readingBuff.getReadings(100);
+    //okay for the rest i'll just explain my logic instead so for getReadings() after i'd display all their sensorReadings with the displaySensorReading func i have
 }
 
 void displayReadings(Sensor& sensor, int numOfTests, MachineCondition condition){
