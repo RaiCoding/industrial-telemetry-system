@@ -1,5 +1,5 @@
 #pragma once
-
+#include <string>
 enum class SensorType{
     TEMPERATURE,
     RPM,
@@ -8,3 +8,4 @@ enum class SensorType{
     PRESSURE,
     VIBRATION
 };
+std::string typeToString(SensorType type);

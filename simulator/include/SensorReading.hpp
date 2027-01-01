@@ -20,5 +20,4 @@ class SensorReading{
         double getValue() const;
         std::string getUnit() const;
         std::chrono::system_clock::time_point getTimestamp() const;
-
 };

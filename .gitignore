@@ -36,3 +36,6 @@ Thumbs.db
 
 #compiler generated debugging files
 *.pdb
+
+# CMake
+build/

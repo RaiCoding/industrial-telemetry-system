@@ -29,3 +29,5 @@ std::chrono::system_clock::time_point SensorReading::getTimestamp() const{
     return timestamp;
 }
 
+
+
